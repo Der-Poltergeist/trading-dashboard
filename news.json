@@ -1,7 +1,7 @@
 {
  "source": "ForexFactory (nfs.faireconomy.media)",
- "fetched_at": "2026-12-09T11:23:13Z",
- "changed_at": "2026-12-08T23:33:49Z",
+ "fetched_at": "2026-12-10T03:02:13Z",
+ "changed_at": "2026-12-10T03:02:13Z",
  "events": [
   {
    "title": "ANZ Job Advertisements m/m",
@@ -472,7 +472,7 @@
    "country": "USD",
    "date": "2026-12-09T10:00:00-05:00",
    "impact": "Low",
-   "forecast": "3.65B",
+   "forecast": "3.65M",
    "previous": "3.75M"
   },
   {
